@@ -1,0 +1,5 @@
+anomalib
+lightning
+matplotlib
+pillow
+opencv-python
